@@ -6,7 +6,7 @@ date: "2024-09-14T00:00:00Z" #Publication date
 image:
   caption: ""
   focal_point: ""
-lastMod: "2026-07-11T00:00:00Z" #Last update YEAR-MM-DD
+lastMod: "2026-11-26T00:00:00Z" #Last update YEAR-MM-DD
 projects: []
 #subtitle: Example
 #summary: Example
@@ -38,6 +38,8 @@ The IGD-20 Test has been widely used in research on disordered gaming and severa
 * **[Polish :poland:](https://doi.org/10.12740/PP/125656)**: Download **[here](https://osf.io/vb25j)**
 
 * **[Spanish :es:](https://doi.org/10.1016/j.chb.2015.11.050)**: Download **[here](https://osf.io/x32da)**
+
+* **[Vietnamese :vietnam:](https://doi.org/10.51403/0868-2836/2021/344)**: Download **[here](https://osf.io/jhrqk)**
 
 * **[Turkish :tr:](https://doi.org/10.5080/u23537)**: Download **[here](https://osf.io/ehs97)**
 
