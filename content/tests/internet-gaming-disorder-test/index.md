@@ -39,7 +39,7 @@ The IGD-20 Test has been widely used in research on disordered gaming and severa
 
 * **[Spanish :es:](https://doi.org/10.1016/j.chb.2015.11.050)**: Download **[here](https://osf.io/x32da)**
 
-* **[Vietnamese :vietnam:](https://doi.org/10.51403/0868-2836/2021/344)**: Download **[here](https://osf.io/jhrqk)**
+* **[Vietnamese :vietnam:](https://doi.org/10.51403/0868-2836/2021/344)**: Download **[here](https://osf.io/pjbz2)**
 
 * **[Turkish :tr:](https://doi.org/10.5080/u23537)**: Download **[here](https://osf.io/ehs97)**
 
