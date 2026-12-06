@@ -47,9 +47,9 @@ Their availability does not imply that they are suitable for every population, l
 cultural context, or application. Users are responsible for evaluating the appropriateness,
 validity, reliability, and limitations of each instrument for its intended purpose.
 
-Unless supported by appropriate scientific, validation evidence, and professional judgement, these
-instruments should not be relied upon as the sole basis for clinical diagnosis, treatment,
-screening, or other consequential decisions.
+If you use an instrument for screening, first check that evidence supports its use for that
+purpose in the population you intend to screen. A test result alone should not determine a
+clinical diagnosis, a course of treatment, or any other consequential decision about an individual.
 
 Users are encouraged to consult the original publications, administration instructions,
 scoring procedures, and relevant scientific literature before applying or interpreting
@@ -85,10 +85,6 @@ or suitability for any particular purpose.
 
 Users are responsible for their decisions concerning the selection, administration,
 interpretation, adaptation, and application of the materials.
-
-To the extent permitted by applicable law, the website owner shall not be liable for
-losses, damages, or adverse consequences arising from reliance upon, use of, misuse of,
-or inability to access the materials.
 
 Nothing in these terms excludes or restricts liability that cannot lawfully be excluded
 or restricted.
