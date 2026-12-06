@@ -6,7 +6,7 @@ date: "2024-09-14T00:00:00Z" #Publication date
 image:
   caption: ""
   focal_point: ""
-lastMod: "2026-11-26T00:00:00Z" #Last update YEAR-MM-DD
+lastMod: "2026-12-06T00:00:00Z" #Last update YEAR-MM-DD
 projects: []
 #subtitle: Example
 #summary: Example
@@ -15,6 +15,11 @@ title: The Internet Gaming Disorder Test (IGD-20 Test)
 aliases:
   - /tests/igd20-test/
 ---
+{{% callout note %}}
+You do not need to contact me for permission to use the tests and resources provided on this website,
+subject to their applicable licensing terms.
+{{% /callout %}}
+
 The IGD-20 Test **[(Pontes et al., 2014)](https://doi.org/10.1371/journal.pone.0110137)** was the first standardized psychometric tool to assess Internet Gaming Disorder (IGD) according to the nine Internet Gaming Disorder (IGD) criteria as suggested by the American Psychiatric Association in the latest edition of the _Diagnostic and Statistical Manual of Mental Disorders_ (DSM-5).
 
 The IGD-20 Test was developed in a heterogeneous sample of 1.003 English-speaking gamers (85.2% males; mean age 26 years). The IGD-20 Test has a total of 20 items and conceptualizes disordered gaming according to the six first-order latent domains (i.e., components) well-established in behavioral addictions: ‘Salience‘, ‘Mood Modification‘, ‘Tolerance‘, and ‘Withdrawal Symptoms‘, ‘Conflict’, and ‘Relapse‘ **[(see Griffiths, 2005)](https://doi.org/10.1080/14659890500114359)**.
@@ -45,4 +50,5 @@ The IGD-20 Test has been widely used in research on disordered gaming and severa
 
 {{% callout note %}}
 If you know of any other existing validation study and/or if you wish to further develop and validate the IGD-20 Test in another language,
-please do get in touch with me via **[email](mailto:contactme@halleypontes.com)**.{{% /callout %}}
+please do get in touch with me via **[email](mailto:contactme@halleypontes.com)**.
+{{% /callout %}}

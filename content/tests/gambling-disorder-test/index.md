@@ -6,7 +6,7 @@ date: 2024-05-15 #Publication date
 image:
   caption: ""
   focal_point: ""
-lastMod: "2026-07-11T00:00:00Z" #Last update YEAR-MM-DD
+lastMod: "2026-12-06T00:00:00Z" #Last update YEAR-MM-DD
 projects: []
 #subtitle: Example
 #summary: Example
@@ -15,6 +15,11 @@ title: The Gambling Disorder Test (GDT)
 aliases:
   - /tests/gdt2/
 ---
+{{% callout note %}}
+You do not need to contact me for permission to use the tests and resources provided on this website,
+subject to their applicable licensing terms.
+{{% /callout %}}
+
 The Gambling Disorder Test (GDT) **[(Pontes et al., 2025)](https://doi.org/10.1037/pas0001374)** is a brief standardized
 psychometric test designed to assess Gambling Disorder (GD code: 6C50) according to the most recent WHO diagnostic
 framework proposed in the **[ICD-11](https://icd.who.int/browse/2025-01/mms/en)**.

@@ -6,7 +6,7 @@ date: "2024-09-14T00:00:00Z" #Publication date
 image:
   caption: ""
   focal_point: ""
-lastMod: "2026-07-14T00:00:00Z" #Last update
+lastMod: "2026-12-06T00:00:00Z" #Last update
 projects: []
 #subtitle: Example
 #summary: Example
@@ -15,6 +15,11 @@ title: Internet Gaming Disorder Scale–Short-Form (IGDS9-SF)
 aliases:
   - /tests/igds9-sf/
 ---
+{{% callout note %}}
+You do not need to contact me for permission to use the tests and resources provided on this website,
+subject to their applicable licensing terms.
+{{% /callout %}}
+
 The IGDS9-SF **[(Pontes et al., 2015)](https://doi.org/10.1016/j.chb.2014.12.006)** was the first brief standardized psychometric tool to assess
 Internet Gaming Disorder (IGD) according to the nine clinical criteria developed by the American Psychiatric Association in the latest edition
 of the _Diagnostic and Statistical Manual of Mental Disorders_ (DSM-5).

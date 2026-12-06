@@ -6,7 +6,7 @@ date: "2024-09-14T00:00:00Z" #Publication date
 image:
   caption: ""
   focal_point: ""
-lastMod: "2026-07-11T00:00:00Z" #Last update YEAR-MM-DD
+lastMod: "2026-12-06T00:00:00Z" #Last update YEAR-MM-DD
 projects: []
 #subtitle: Example
 #summary: Example
@@ -15,6 +15,11 @@ title: The Internet Disorder Scale (IDS-15)
 aliases:
   - /tests/ids-15/
 ---
+{{% callout note %}}
+You do not need to contact me for permission to use the tests and resources provided on this website,
+subject to their applicable licensing terms.
+{{% /callout %}}
+
 The IDS-15 **[(Pontes & Griffiths, 2017)](https://doi.org/10.1016/j.addbeh.2015.09.003)** was developed in a study that involved the participation of 1.105 English-speaking Internet users.
 
 The IDS-15 has a total of 15 items that measure and conceptualize Internet addiction according to the four distinct latent domains: ‘Escapism and dysfunctional emotional coping‘, ‘Withdrawal symptoms‘, ‘Impairments and dysfunctional self-regulation‘, and ‘Dysfunctional Internet-related self-control‘.

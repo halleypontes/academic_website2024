@@ -1,15 +1,16 @@
 ---
 title: Psychometric Tests
 date: 2026-07-11 #change date when updating this page
-lastmod: "2026-10-22T00:00:00Z" #Last update
+lastmod: "2026-12-06T00:00:00Z" #Last update
 pager: false
 ---
 Here you can browse and freely access a variety of psychometric tests
 I have developed over the years.
 
 {{% callout note %}}
-**Please note that you do not need to contact me to ask for permission to use
-any of the tests and resources provided in my website**
+Please note that you do not need to contact me for permission to use
+the tests and resources provided on this website, subject to their
+applicable licensing terms.
 {{% /callout %}}
 
 ## Gaming disorder
@@ -29,7 +30,7 @@ any of the tests and resources provided in my website**
 
 ## Others & misc
 {{% callout warning %}}
-**This section still under construction**
+This section still under construction
 {{% /callout %}}
 
 - [Burnout Syndrome Test (BST)](https://stephanietowch.com/tests/burnout-syndrome-test/)

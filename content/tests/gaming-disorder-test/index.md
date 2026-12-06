@@ -6,7 +6,7 @@ date: "2024-09-14T00:00:00Z" #Publication date YEAR-MM-DD
 image:
   caption: ""
   focal_point: ""
-lastMod: "2026-07-12T00:00:00Z" #Last update YEAR-MM-DD
+lastMod: "2026-12-06T00:00:00Z" #Last update YEAR-MM-DD
 projects: []
 #subtitle: Example
 #summary: Example
@@ -15,6 +15,11 @@ title: The Gaming Disorder Test (GDT)
 aliases:
   - /tests/gdt/
 ---
+{{% callout note %}}
+You do not need to contact me for permission to use the tests and resources provided on this website,
+subject to their applicable licensing terms.
+{{% /callout %}}
+
 The GDT **[(Pontes et al., 2021)](https://doi.org/10.1007/s11469-019-00088-z)** is a first brief standardized psychometric tool
 developed to assess Gaming Disorder (GD) in light of the current diagnostic criteria developed by World Health Organization in the latest
 revision of the _International Classification of Diseases 11th Revision_ (ICD-11).
