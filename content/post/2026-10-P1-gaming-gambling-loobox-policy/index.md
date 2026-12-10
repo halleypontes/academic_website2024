@@ -16,7 +16,7 @@ image:
   focal_point: ""
   placement: 2
   preview_only: true
-lastmod: "2026-10-22T00:00:00Z"
+lastmod: "2026-12-10T00:00:00Z"
 projects: []
 #subtitle: ""
 summary: "How my research on loot boxes and young people is contributing to the evidence base for digital child protection in Brazil"
@@ -38,7 +38,7 @@ I am delighted to share an important milestone in the impact of my research on l
 
 On 15<sup>th</sup> October 2026, the Brazilian Ministry of Justice published
 **[Technical Note No. 55/2026](https://www.gov.br/mj/pt-br/assuntos/noticias-1/mjsp-pede-a-anpd-que-monitore-jogos-eletronicos-com-caixas-de-recompensa-que-nao-implementaram-verificacao-de-idade/NotaTcnican55.pdf/view)**,
-an official government document examining the implementation and enforcement of Brazil’s new law, the Digital Child and Adolescent Statute (**[Law No. 15,211/2025](https://presidencia.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm)**,
+an official government document examining the implementation and enforcement of Brazil’s new law, the Digital Child and Adolescent Statute (**[Law No. 15,211/2025](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15211.htm)**,
 known as ECA Digital).
 
 Two studies (see **[Study 1](https://doi.org/10.1016/j.chb.2021.107012)** and **[Study 2](https://doi.org/10.1016/j.chb.2021.107012)**) I co-authored on loot boxes have been cited in this document, which reviews
